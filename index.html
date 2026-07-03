@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Una Historia para Reflexionar</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:linear-gradient(135deg,#a8e6ff,#d8b4ff);
+    min-height:100vh;
+}
+
+.pantalla{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    height:100vh;
+    text-align:center;
+}
+
+h1{
+    color:#333;
+}
+
+button{
+    padding:15px 30px;
+    border:none;
+    border-radius:15px;
+    font-size:18px;
+    cursor:pointer;
+    background:#6c63ff;
+    color:white;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+#contenido{
+    display:none;
+    padding:30px;
+    max-width:900px;
+    margin:auto;
+}
+
+.tarjeta{
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+    margin-bottom:25px;
+}
+
+textarea{
+    width:100%;
+    height:180px;
+    border-radius:15px;
+    padding:15px;
+    font-size:16px;
+    resize:none;
+}
+
+#mensaje{
+    display:none;
+    margin-top:15px;
+    padding:15px;
+    background:#d4ffd4;
+    border-radius:15px;
+}
+</style>
+</head>
+<body>
+
+<div id="inicio" class="pantalla">
+    <h1>🛡️ Una Historia para Reflexionar</h1>
+    <p>Una página sobre el respeto, la empatía y el bullying.</p>
+    <button onclick="entrar()">Comenzar</button>
+</div>
+
+<div id="contenido">
+
+    <div class="tarjeta">
+        <h2>📖 Historia</h2>
+
+        <p>
+        Lucas era un estudiante nuevo en la escuela. Al principio estaba emocionado
+        por hacer amigos, pero algunos compañeros comenzaron a burlarse de su forma
+        de hablar.
+        </p>
+
+        <p>
+        Cada día le ponían apodos y se reían cuando participaba en clase. Lucas
+        intentaba ignorarlos, pero poco a poco empezó a sentirse triste.
+        </p>
+
+        <p>
+        Ya no quería levantar la mano ni jugar durante los recreos. Un día,
+        una compañera llamada Sofía notó que estaba solo y decidió sentarse
+        con él.
+        </p>
+
+        <p>
+        Sofía habló con un profesor sobre lo que estaba ocurriendo. Gracias a
+        su ayuda y al apoyo de otros compañeros, Lucas volvió a sentirse seguro.
+        </p>
+
+        <p>
+        Comprendió que no estaba solo y que siempre hay personas dispuestas
+        a ayudar.
+        </p>
+    </div>
+
+    <div class="tarjeta">
+        <h2>💭 Reflexión</h2>
+
+        <p>
+        Una broma puede parecer pequeña para quien la dice,
+        pero muy grande para quien la recibe.
+        </p>
+
+        <p>
+        Tratar a los demás con respeto puede cambiar el día
+        de una persona e incluso su vida.
+        </p>
+    </div>
+
+    <div class="tarjeta">
+        <h2>✍️ Tu Espacio</h2>
+
+        <p>
+        ¿Has visto o vivido alguna situación de bullying?
+        Puedes escribir tus pensamientos o experiencias.
+        No es necesario escribir nombres.
+        </p>
+
+        <textarea placeholder="Escribe aquí..."></textarea>
+
+        <br><br>
+
+        <button onclick="enviarTexto()">Enviar</button>
+
+        <div id="mensaje">
+            💙 Gracias por compartir tus pensamientos.
+            Recuerda que siempre es bueno hablar con un adulto
+            de confianza si necesitas ayuda.
+        </div>
+    </div>
+
+</div>
+
+<script>
+function entrar(){
+    document.getElementById("inicio").style.display="none";
+    document.getElementById("contenido").style.display="block";
+}
+
+function enviarTexto(){
+    document.getElementById("mensaje").style.display="block";
+}
+</script>
+
+</body>
+</html>
